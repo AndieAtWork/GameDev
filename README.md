@@ -2,6 +2,11 @@
 Unity game development
 
 # SPOOK (not the actual name): A horror take on the Minotaur of Crete 
+
+**(Unfinished)**
+**Map procedural generation, non euclidean maze**
+**Unity 2D, C#**
+
 # https://sites.google.com/view/andieatwork/crete
 
 # CRETE Update 16/05/1026
